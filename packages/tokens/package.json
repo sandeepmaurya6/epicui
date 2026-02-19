@@ -1,0 +1,21 @@
+{
+    "name": "@epicui/tokens",
+    "version": "0.1.0",
+    "description": "Design tokens for Epic UI — CSS custom properties for colors, typography, spacing, and shadows",
+    "main": "src/index.css",
+    "files": [
+        "src/**/*.css"
+    ],
+    "keywords": [
+        "design-tokens",
+        "css-variables",
+        "epicui"
+    ],
+    "license": "MIT",
+    "scripts": {
+        "clean": "rm -rf dist",
+        "lint": "echo 'no lint for tokens'",
+        "type-check": "echo 'no type-check for tokens'",
+        "build": "echo 'no build step for tokens — raw CSS'"
+    }
+}
