@@ -13,7 +13,7 @@ const meta: Meta<typeof Button> = {
         },
         size: {
             control: 'select',
-            options: ['sm', 'default', 'lg', 'icon'],
+            options: ['xs', 'sm', 'default', 'lg', 'icon'],
             description: 'The size of the button',
         },
         disabled: {
