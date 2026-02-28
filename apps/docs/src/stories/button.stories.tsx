@@ -16,6 +16,11 @@ const meta: Meta<typeof Button> = {
             options: ['xs', 'sm', 'default', 'lg', 'icon'],
             description: 'The size of the button',
         },
+        shape: {
+            control: 'select',
+            options: ['sharp', 'slight', 'rounded'],
+            description: 'The border-radius shape of the button',
+        },
         disabled: {
             control: 'boolean',
             description: 'Whether the button is disabled',
@@ -29,6 +34,7 @@ const meta: Meta<typeof Button> = {
         children: 'Button',
         variant: 'default',
         size: 'default',
+        shape: 'slight',
         disabled: false,
     },
 };
@@ -133,10 +139,61 @@ export const AllVariants: Story = {
 export const AllSizes: Story = {
     render: () => (
         <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
+            <Button size="xs">XSmall</Button>
             <Button size="sm">Small</Button>
             <Button size="default">Default</Button>
             <Button size="lg">Large</Button>
             <Button size="icon">★</Button>
+        </div>
+    ),
+};
+
+/** Sharp shape — square corners, all 5 sizes. */
+export const ShapeSharp: Story = {
+    render: () => (
+        <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
+            <Button shape="sharp" size="xs">XSmall</Button>
+            <Button shape="sharp" size="sm">Small</Button>
+            <Button shape="sharp" size="default">Default</Button>
+            <Button shape="sharp" size="lg">Large</Button>
+            <Button shape="sharp" size="icon">★</Button>
+        </div>
+    ),
+};
+
+/** Slight shape — subtle rounding (default), all 5 sizes. */
+export const ShapeSlight: Story = {
+    render: () => (
+        <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
+            <Button shape="slight" size="xs">XSmall</Button>
+            <Button shape="slight" size="sm">Small</Button>
+            <Button shape="slight" size="default">Default</Button>
+            <Button shape="slight" size="lg">Large</Button>
+            <Button shape="slight" size="icon">★</Button>
+        </div>
+    ),
+};
+
+/** Rounded shape — pill-shaped, all 5 sizes. */
+export const ShapeRounded: Story = {
+    render: () => (
+        <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
+            <Button shape="rounded" size="xs">XSmall</Button>
+            <Button shape="rounded" size="sm">Small</Button>
+            <Button shape="rounded" size="default">Default</Button>
+            <Button shape="rounded" size="lg">Large</Button>
+            <Button shape="rounded" size="icon">★</Button>
+        </div>
+    ),
+};
+
+/** All 3 shapes compared at default size. */
+export const AllShapes: Story = {
+    render: () => (
+        <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
+            <Button shape="sharp">Sharp</Button>
+            <Button shape="slight">Slight</Button>
+            <Button shape="rounded">Rounded</Button>
         </div>
     ),
 };
